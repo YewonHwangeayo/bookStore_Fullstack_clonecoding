@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3"
+  },
+  "scripts": {
+    "dev": "npm --prefix BookStore_Frontend run dev",
+    "build": "npm --prefix BookStore_Frontend run build",
+    "lint": "npm --prefix BookStore_Frontend run lint",
+    "backend": "cd BookStore_Backend && ./mvnw spring-boot:run",
+    "backend:build": "cd BookStore_Backend && ./mvnw -DskipTests package"
+  }
+}
